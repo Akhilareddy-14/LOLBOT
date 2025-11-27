@@ -1,0 +1,7 @@
+{
+  "name": "Copy of LolBot ❤‍🩹 — The Empathetic AI Lip-Sync Chatbot",
+  "description": "A web-based empathetic AI companion where users can speak or type to LolBot. LolBot listens, transcribes, replies with both text and voice, and lip-syncs through an animated avatar.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
